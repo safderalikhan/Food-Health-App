@@ -1,0 +1,8 @@
+{
+  "name": "NutriMind AI",
+  "description": "An AI-powered food & health coach for personalized nutrition, meal tracking, and habit building.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
